@@ -13,6 +13,7 @@
   <title>깐비의 취향 선반</title>
   <link rel="stylesheet" href="style.css">
   <script src="products.js" defer></script>
+  <script src="shelf-render.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -27,16 +28,19 @@
       <aside class="disclosure"><span aria-hidden="true">ⓘ</span><p>구매 링크 안내<br><span>이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 일정액의 수수료를 제공받습니다.</span><span>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span><span class="price-note">쿠팡·네이버 가격을 비교해서 더 저렴한 곳의 링크를 올려둘게요.</span><span>확인일 2026.12.13 · 와우·쿠폰·배송비와 옵션에 따라 실제 결제금액은 달라질 수 있어요. 동일 상품을 찾지 못한 곳은 비교에서 제외했어요.</span></p></aside>
 
       <section class="catalog" aria-labelledby="catalog-title">
-        <div class="section-title"><div><span class="eyebrow">KKANBI’S PICKS</span><h2 id="catalog-title">뭐 찾고 있었어요?</h2></div><span class="small-note">하나씩 채우는 중 <i aria-hidden="true">↙</i></span></div>
-<fieldset class="category-tabs"><legend class="sr-only">물건 종류</legend><input type="radio" name="shelf-group" id="group-all" value="all" checked><label for="group-all">전체</label><input type="radio" name="shelf-group" id="group-toys" value="toys" ><label for="group-toys">장난감</label><input type="radio" name="shelf-group" id="group-household" value="household" ><label for="group-household">생활용품</label><input type="radio" name="shelf-group" id="group-clothing" value="clothing" ><label for="group-clothing">옷</label><input type="radio" name="shelf-group" id="group-food" value="food" ><label for="group-food">먹거리</label></fieldset>
+        <div class="section-title"><div><span class="eyebrow">KKANBI’S PICKS</span><h2 id="catalog-title">오늘은 어느 선반을 볼까요?</h2></div><span class="small-note">하나씩 채우는 중 <i aria-hidden="true">↙</i></span></div>
+<fieldset class="category-tabs"><legend class="sr-only">물건 종류</legend><input type="radio" name="shelf-group" id="group-all" value="all" checked><label for="group-all">전체</label><input type="radio" name="shelf-group" id="group-toys" value="toys" ><label for="group-toys">장난감</label><input type="radio" name="shelf-group" id="group-books" value="books"><label for="group-books">책</label><input type="radio" name="shelf-group" id="group-household" value="household" ><label for="group-household">생활용품</label><input type="radio" name="shelf-group" id="group-clothing" value="clothing" ><label for="group-clothing">옷</label><input type="radio" name="shelf-group" id="group-food" value="food" ><label for="group-food">먹거리</label></fieldset>
         <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"></circle><path d="m15 15 5 5"></path></svg><input id="search" type="search" placeholder="제품 이름으로 찾아보세요" aria-label="제품 이름 검색" autocomplete="off"><kbd aria-hidden="true">찾기</kbd></label>
         <div class="filters" role="group" aria-label="추천템 분류"><button type="button" class="active" data-filter="all" aria-pressed="true">전체 보기</button><button type="button" data-filter="repeat" aria-pressed="false">↻ N차 구매템</button><button type="button" data-filter="recommend" aria-pressed="false">♡ 써보고 추천템</button></div>
         <div class="results-heading"><span id="result-label">우리 집 추천 선반</span><span id="count" aria-live="polite"></span></div>
-        <p class="table-hint">상품 하나를 한 줄에 · 폰에서는 표를 옆으로 밀어보세요 ↔</p><div class="table-scroll" role="region" aria-label="추천템 비교표, 좌우로 스크롤" tabindex="0"><table class="product-table"><caption class="sr-only">상품별 등급, 추천 대상, 장점, 단점, 아기 테스트 기준과 구매 링크</caption><thead><tr><th scope="col">상품명</th><th scope="col">등급</th><th scope="col">이런 분께 추천</th><th scope="col">장점</th><th scope="col">단점</th><th scope="col">테스트 기준 (아기)</th><th scope="col">구매 링크</th></tr></thead><tbody id="products"></tbody></table></div>
+        <p class="shelf-hint">등급 높은 순으로 진열했어요. 옆으로 넘기며 구경해요. <span>물건에 마우스를 올리거나 눌러서 상세 후기를 볼 수 있어요.</span></p>
+        <div id="products" class="shelves"></div>
+        <p class="art-note">진열 그림은 상품을 표현한 일러스트예요. 실제 모습·구성은 구매 페이지에서 확인해주세요.</p>
         <div id="empty" class="empty" hidden><span aria-hidden="true">⌕</span><h3>아직 선반에 없어요</h3><p id="empty-text">다른 이름으로 찾아볼까요?</p><button id="reset" type="button">전체 선반 보기</button></div>
       </section>
 <details class="grade-guide"><summary>추천 기준이 궁금하다면? <span aria-hidden="true">＋</span></summary><div class="grade-content">
 <span class="eyebrow">깐비의 기준 = 내가 다시 살까?</span><h2 id="grade-title">등급은 이렇게 매겨요</h2><dl>
+<div><dt class="grade grade-6">✦ 어나더레벨</dt><dd>깐비의 최상위 추천 등급.<span>완성된 단독 후기에서 이 등급을 받은 물건만 표시해요.</span></dd></div>
 <div><dt class="grade grade-5">●●●●● 강추</dt><dd>한 달 이상 써보고, 다시 사도 이걸 고를 마음.<span>꾸준히 손이 가고, 지인에게 선물로 사줄 만큼 좋아요.</span></dd></div>
 <div><dt class="grade grade-4">●●●●○ 추천</dt><dd>괜찮고 사소한 단점은 있어요.<span>꾸준히 잘 쓰고 있어요.</span></dd></div>
 <div><dt class="grade grade-3">●●●○○ 무난무난</dt><dd>비슷한 다른 걸 사도 될 듯해요.<span>가끔 쓰지만, 꼭 이 제품일 필요는 없어요.</span></dd></div>
@@ -46,6 +50,7 @@
       <section class="note"><span class="note-flower" aria-hidden="true">✿</span><div><h2>많이보다, 오래 쓰는 것.</h2><p>물건은 한 달 이상 써보고,<br>먹거리는 직접 먹어본 뒤에 추천해요.<br>좋았던 점도, 아쉬웠던 점도 솔직하게.</p></div><span class="note-sign">깐비 드림 ♡</span></section>
       <a class="blog" href="https://blog.naver.com/creator_kkanbi" target="_blank" rel="noopener noreferrer"><span><small>조금 더 자세한 이야기는</small><strong>생활실험실 블로그에서</strong></span><span aria-hidden="true">↗</span></a>
     </main>
+    <aside id="product-details" class="detail-popup" aria-label="상품 상세 후기" hidden><button id="detail-close" class="detail-close" type="button" aria-label="상세 후기 닫기">×</button><div id="detail-content"></div></aside>
     <footer><span class="footer-brand">kkanbi ✿</span><p>육아는 편하게, 남는 시간엔 창작.</p><small>© 깐비의 생활실험실</small></footer>
   </div>
 </body>

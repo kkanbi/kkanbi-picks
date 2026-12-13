@@ -5,7 +5,7 @@ window.KKANBI_PRODUCTS = [
   {
     "id": "funnybook",
     "name": "아띠래빗 마이 퍼니북",
-    "group": "toys",
+    "group": "books",
     "category": "recommend",
     "label": "장난감",
     "grade": "강추",

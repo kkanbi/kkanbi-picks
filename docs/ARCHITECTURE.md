@@ -1,5 +1,5 @@
 # 깐비의 취향 선반 구조
 
-정적 HTML/CSS/JavaScript 페이지. products.js → build.mjs → index.html. 런타임 app.js는 분류·검색을 담당한다. 생성된 HTML에는 상품 표·스타일·캐릭터 이미지가 내장돼 JavaScript 없이도 목록·구매 링크를 볼 수 있다.
+정적 HTML/CSS/JavaScript 페이지. products.js + shelf-render.js → build.mjs → index.html. 빌드와 브라우저가 같은 선반 렌더러를 사용한다. app.js는 분류·검색·가로 스크롤 버튼과 상세 후기 팝업을 담당한다. 마우스 올리기/키보드 포커스로 상세 후기를 보고 터치에서는 하단 패널로 연다. 생성된 HTML에는 5개 선반·상품 일러스트·스타일·캐릭터 이미지가 내장돼 JavaScript 없이도 목록·구매 링크·details 후기를 볼 수 있다.
 
 가입·결제·서버·데이터베이스 없음. 구매 버튼은 발급된 네이버·쿠팡 제휴 주소로 연결한다.
