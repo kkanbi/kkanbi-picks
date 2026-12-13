@@ -16,8 +16,8 @@ window.KKANBI_PRODUCTS = [
     "image": "",
     "art": "toy",
     "color": "#f5ead5",
-    "naverUrl": "https://naver.me/5ECKMeaD",
-    "coupangUrl": "",
+    "naverUrl": "",
+    "coupangUrl": "https://link.coupang.com/a/jrO9SLkuCO",
     "demo": false
   },
   {
@@ -53,7 +53,7 @@ window.KKANBI_PRODUCTS = [
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
-    "coupangUrl": "",
+    "coupangUrl": "https://link.coupang.com/a/jrO8pe4MSG",
     "demo": false
   },
   {
@@ -96,7 +96,7 @@ window.KKANBI_PRODUCTS = [
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
-    "coupangUrl": "",
+    "coupangUrl": "https://link.coupang.com/a/jrPbhacpmm",
     "demo": false
   },
   {
@@ -132,7 +132,7 @@ window.KKANBI_PRODUCTS = [
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
-    "coupangUrl": "",
+    "coupangUrl": "https://link.coupang.com/a/jrPdUKRgA0",
     "demo": false
   },
   {
@@ -168,7 +168,7 @@ window.KKANBI_PRODUCTS = [
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
-    "coupangUrl": "",
+    "coupangUrl": "https://link.coupang.com/a/jrPfwDoggu",
     "demo": false
   },
   {
