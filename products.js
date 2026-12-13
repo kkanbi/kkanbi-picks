@@ -1,5 +1,4 @@
 // 단독 리뷰가 완성되고 등급이 추천 이상인 물건만 등록합니다.
-// 맨 위 고정은 지정한 어나더레벨 1개입니다.
 window.KKANBI_PINNED_ID = "edutable";
 window.KKANBI_PRODUCTS = [
   {
@@ -13,12 +12,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "펠트라 물고 빨아도 안 찢어짐 · 마감 탄탄",
     "cons": "가격대 있음 · 서기 시작하니 덜 봄",
     "testBasis": "8개월쯤 떼고 붙이기 시작 · 10개월까지 사용",
-    "image": "",
+    "image": "assets/products/funnybook.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "https://link.coupang.com/a/jrO9SLkuCO",
-    "demo": false
+    "demo": false,
+    "photoKind": "catalog"
   },
   {
     "id": "applebox",
@@ -31,12 +31,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "붙이면 떼며 20분 놀이 · 케이스도 놀잇감·정리함",
     "cons": "비슷한 제품보다 비쌈 · 8개월엔 손힘 부족",
     "testBasis": "8개월엔 물기만 함 → 9개월 최애 / 한 달 후기",
-    "image": "",
+    "image": "assets/products/applebox.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "",
-    "demo": false
+    "demo": false,
+    "photoKind": "lifestyle"
   },
   {
     "id": "edutable",
@@ -49,12 +50,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "6가지 형태로 활용 · 누워서·엎드려서·앉아서 사용",
     "cons": "걸음마 시작하니 보조기에 살짝 밀림",
     "testBasis": "3~10개월 / 7달째 사용",
-    "image": "",
+    "image": "assets/products/edutable.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "https://link.coupang.com/a/jrO8pe4MSG",
-    "demo": false
+    "demo": false,
+    "photoKind": "catalog"
   },
   {
     "id": "crab",
@@ -67,7 +69,7 @@ window.KKANBI_PRODUCTS = [
     "pros": "진동을 끌어안고 · 기면서 따라감 · 목소리 버전",
     "cons": "가끔 무한 반복 · 건전지가 빨리 닳음",
     "testBasis": "5월 구매 / 7~8개월부터 끌어안기 · 10개월에도 사용",
-    "image": "",
+    "image": "assets/products/crab.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "https://naver.me/5ECKMeaS",
@@ -79,7 +81,8 @@ window.KKANBI_PRODUCTS = [
       "coupang": 21900,
       "shipping": 0,
       "note": "두 판매처 동가·무료배송, 네이버 제휴 링크 연결"
-    }
+    },
+    "photoKind": "lifestyle"
   },
   {
     "id": "chopper",
@@ -92,12 +95,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "작동 시간으로 입자 조절 · 오래 갈면 곱게",
     "cons": "유선 · 소리가 살짝 큼",
     "testBasis": "엄마가 이유식 재료에 사용 / 10월 구매 · 11월 후기 당시 7주 사용",
-    "image": "",
+    "image": "assets/products/chopper.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "https://link.coupang.com/a/jrPbhacpmm",
-    "demo": false
+    "demo": false,
+    "photoKind": "catalog"
   },
   {
     "id": "bunnyhelmet",
@@ -110,12 +114,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "토끼라 귀여움 · 다시 사도 이걸 고를 마음",
     "cons": "앉기가 안정되니 점점 안 씀 · 걸음마 때 활용은 미정",
     "testBasis": "10개월 앉기 연습 / 11월 2일부터 한 달 사용",
-    "image": "",
+    "image": "assets/products/bunnyhelmet.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "",
-    "demo": false
+    "demo": false,
+    "photoKind": "lifestyle"
   },
   {
     "id": "willco",
@@ -128,12 +133,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "묵직하고 탄탄 · 냄새 없음 · 눈높이·모양이 좋음",
     "cons": "처음엔 자꾸 빨아서 천 덮음 · 아직 독서보다 잡고 서기용",
     "testBasis": "10개월 기준 / 9월 8일부터 3달 사용",
-    "image": "",
+    "image": "assets/products/willco.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "https://link.coupang.com/a/jrPdUKRgA0",
-    "demo": false
+    "demo": false,
+    "photoKind": "lifestyle"
   },
   {
     "id": "lapdesk",
@@ -146,12 +152,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "탄탄하고 덜 밀림 · 다리만 펴면 설치 · 접어 수납",
     "cons": "기존 후기에서 단점 언급 없음",
     "testBasis": "엄마 작업용 / 아기가 잡아당기고 매달린 상황, 사용 월령·브랜드 미확인",
-    "image": "",
+    "image": "assets/products/lapdesk.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "",
-    "demo": false
+    "demo": false,
+    "photoKind": "lifestyle"
   },
   {
     "id": "gown",
@@ -164,12 +171,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "얼룩이 잘 지워짐 · 지퍼 분리 · 노미 의자에 걸기 편함",
     "cons": "10개월엔 목둘레 커서 턱받이 병행 · 파우치 세탁 때 거슬림",
     "testBasis": "10개월 / 10월 25일부터 한 달 넘게 사용",
-    "image": "",
+    "image": "assets/products/gown.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "https://link.coupang.com/a/jrPfwDoggu",
-    "demo": false
+    "demo": false,
+    "photoKind": "catalog"
   },
   {
     "id": "kimchirice",
@@ -182,12 +190,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "팬에 3~5분 · 얇게 펴면 누룽지가 맛있음",
     "cons": "적당히 자극적 · 계란·고기 곁들이기",
     "testBasis": "엄마 식사 / 여러 제품 먹어본 뒤 두 봉째 재구매",
-    "image": "",
+    "image": "assets/products/kimchirice.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "",
-    "demo": false
+    "demo": false,
+    "photoKind": "lifestyle"
   },
   {
     "id": "olmare",
@@ -200,12 +209,13 @@ window.KKANBI_PRODUCTS = [
     "pros": "양배추 더 넣어도 간이 딱 · 남은 국물에 볶음밥",
     "cons": "닭이 가끔 질김",
     "testBasis": "엄마 저녁 / 12월 4일 조리 후기",
-    "image": "",
+    "image": "assets/products/olmare.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "",
-    "demo": false
+    "demo": false,
+    "photoKind": "lifestyle"
   },
   {
     "id": "baetteok",
@@ -218,11 +228,12 @@ window.KKANBI_PRODUCTS = [
     "pros": "분모자 포함 · 덜 자극적이면서 밍밍하지 않음",
     "cons": "가격이 배달과 별 차이 없음",
     "testBasis": "엄마 식사 / 물 320ml 중 120ml를 오트우유로 바꿔 조리",
-    "image": "",
+    "image": "assets/products/baetteok.jpg",
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
     "coupangUrl": "",
-    "demo": false
+    "demo": false,
+    "photoKind": "lifestyle"
   }
 ];
