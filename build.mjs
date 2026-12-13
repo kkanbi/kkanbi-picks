@@ -6,7 +6,7 @@ const base=path.dirname(fileURLToPath(import.meta.url)),read=name=>fs.readFileSy
 const context={window:{},URL};vm.runInNewContext(read('products.js'),context);vm.runInNewContext(read('shelf-render.js'),context);
 const productsForHtml=context.window.KKANBI_PRODUCTS.map(p=>({...p,image:p.image&&p.image.startsWith('assets/')?'data:image/jpeg;base64,'+fs.readFileSync(path.join(base,p.image)).toString('base64'):p.image}));
 let html=read('page.template.html');
-html=html.replace('<link rel="stylesheet" href="style.css">',()=>`<style>\n${read('style.css')}\n</style>`);
+html=html.replace('<link rel="stylesheet" href="style.css">',()=>`<style>\n${read('style.css').replace('url("assets/hero-shelf-background.webp")','url("data:image/webp;base64,'+fs.readFileSync(path.join(base,'assets/hero-shelf-background.webp')).toString('base64')+'")')}\n</style>`);
 for(const file of ['products.js','shelf-render.js','app.js'])html=html.replace(`  <script src="${file}" defer></script>`,'');
 html=html.replace('src="assets/kkanbi-shelf.png"',()=>`src="data:image/png;base64,${fs.readFileSync(path.join(base,'assets/kkanbi-shelf.png')).toString('base64')}"`);
 html=html.replace('<div id="products" class="shelves"></div>',()=>`<div id="products" class="shelves">${context.window.KKANBI_SHELF.render(productsForHtml,context.window.KKANBI_PINNED_ID)}</div>`);
