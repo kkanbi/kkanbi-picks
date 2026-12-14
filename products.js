@@ -18,7 +18,8 @@ window.KKANBI_PRODUCTS = [
     "naverUrl": "",
     "coupangUrl": "https://link.coupang.com/a/jrO9SLkuCO",
     "demo": false,
-    "photoKind": "catalog"
+    "photoKind": "catalog",
+    "clipUrl": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%227Xp-zJE7fbA11uGQjAzj%22%2C%22open%22%3Atrue%7D&mediaType=ALL&serviceType=CLIP&seedMediaId=DF403881B6550BDEFA1938A4F6B7CF5C76E3"
   },
   {
     "id": "applebox",
@@ -37,7 +38,8 @@ window.KKANBI_PRODUCTS = [
     "naverUrl": "",
     "coupangUrl": "",
     "demo": false,
-    "photoKind": "lifestyle"
+    "photoKind": "lifestyle",
+    "clipUrl": "https://m.naver.com/shorts/?seedMediaId=326FB30B46D66993B2B1D5B514FF67079093&serviceType=CLIP"
   },
   {
     "id": "edutable",
@@ -158,7 +160,8 @@ window.KKANBI_PRODUCTS = [
     "naverUrl": "",
     "coupangUrl": "",
     "demo": false,
-    "photoKind": "lifestyle"
+    "photoKind": "lifestyle",
+    "clipUrl": "https://naver.me/G4dUtEld"
   },
   {
     "id": "gown",
@@ -177,7 +180,8 @@ window.KKANBI_PRODUCTS = [
     "naverUrl": "",
     "coupangUrl": "https://link.coupang.com/a/jrPfwDoggu",
     "demo": false,
-    "photoKind": "catalog"
+    "photoKind": "catalog",
+    "clipUrl": "https://naver.me/5wrYEVcL"
   },
   {
     "id": "kimchirice",
