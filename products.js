@@ -36,7 +36,7 @@ window.KKANBI_PRODUCTS = [
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
-    "coupangUrl": "",
+    "coupangUrl": "https://link.coupang.com/a/jtrg3PBuOO",
     "demo": false,
     "photoKind": "lifestyle",
     "clipUrl": "https://m.naver.com/shorts/?seedMediaId=326FB30B46D66993B2B1D5B514FF67079093&serviceType=CLIP"
@@ -120,7 +120,7 @@ window.KKANBI_PRODUCTS = [
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
-    "coupangUrl": "",
+    "coupangUrl": "https://link.coupang.com/a/jtq8L1vNwj",
     "demo": false,
     "photoKind": "lifestyle"
   },
@@ -158,7 +158,7 @@ window.KKANBI_PRODUCTS = [
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "",
-    "coupangUrl": "",
+    "coupangUrl": "https://link.coupang.com/a/jtrlyOjij6",
     "demo": false,
     "photoKind": "lifestyle",
     "clipUrl": "https://naver.me/G4dUtEld"

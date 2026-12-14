@@ -1,0 +1,31 @@
+{
+  "verified": "2026-12-14",
+  "issued": {
+    "bunnyhelmet": {
+      "url": "https://link.coupang.com/a/jtq8L1vNwj",
+      "affiliate": true,
+      "store": "쿠팡",
+      "source": "https://www.coupang.com/vp/products/7245398136?itemId=18418928386"
+    },
+    "applebox": {
+      "url": "https://link.coupang.com/a/jtrg3PBuOO",
+      "affiliate": true,
+      "store": "쿠팡",
+      "source": "https://www.coupang.com/vp/products/9648240998?itemId=28835421550"
+    },
+    "lapdesk": {
+      "url": "https://link.coupang.com/a/jtrlyOjij6",
+      "affiliate": true,
+      "store": "쿠팡",
+      "source": "https://www.coupang.com/vp/products/9257957859?itemId=27389486209",
+      "option": "600x365x275mm / 판매자 엑스코아 주식회사 / 39,800원 + 배송비 4,000원"
+    }
+  },
+  "pending": {
+    "kimchirice": "브랜드 커넥트 차려낸 검색 0건. 쿠팡 후보 가격 및 컬리 동일 구성 비교 미완료.",
+    "olmare": "브랜드 커넥트 올마레 검색 0건. 기존 쿠팡 후보는 1+1 구성이라 제외.",
+    "baetteok": "브랜드 커넥트 배떡 검색 0건. 기존 쿠팡 후보는 로제누들로 다른 상품이라 제외."
+  },
+  "naverDesk": "만물상점 스마트점 참여 상품 35개 중 좌식 책상 없음. 엑스코아 검색에도 미노출.",
+  "naverApplebox": "킨더픽 검색 0건. 사용자 구매 사진과 쿠팡 킨더픽 애플박스 상품 사진 대조."
+}
