@@ -34,6 +34,9 @@
 /* Reserve the review row and align every card from the same top edge. */
 .shelf-item{align-self:stretch;display:flex;flex-direction:column}.shelf-item>.review-links{min-height:36px}.shelf-item>.purchase-links{margin-top:auto}@media(max-width:650px){.shelf-item>.review-links{min-height:44px}}
 
+/* Keep the number in the heading row; the description gets its own row. */
+.shelf-caption{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:12px;row-gap:2px}.shelf-caption>div{display:contents}.shelf-number{grid-column:1;grid-row:1;line-height:1}.shelf-caption h3{grid-column:2;grid-row:1;display:flex;align-items:center;line-height:1.4}.shelf-caption h3 span{display:inline-flex;align-items:center;justify-content:center;flex:none;font-family:Arial,sans-serif;line-height:1}.shelf-caption p{grid-column:2;grid-row:2;margin:0}@media(max-width:650px){.shelf-caption{column-gap:8px}}
+
 </style>
 
 
