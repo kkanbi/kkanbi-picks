@@ -239,5 +239,24 @@ window.KKANBI_PRODUCTS = [
     "coupangUrl": "",
     "demo": false,
     "photoKind": "lifestyle"
+  },
+  {
+    "id": "lahan",
+    "name": "라한셀렉트 경주",
+    "group": "stay",
+    "category": "recommend",
+    "label": "숙소",
+    "grade": "추천",
+    "recommendedFor": "아기랑 푹 자는 게 제일 중요한 집",
+    "pros": "깨끗하고 넓음 · 침대 좋음 · 방음 잘됨 · 수압 좋음",
+    "cons": "바닥 난방 안 됨 · 매우 건조 · 넓은 스위트도 화장실 한 개",
+    "testBasis": "11개월 아기랑 / 2026년 12월 20일 1박 · 디럭스트윈 (내돈내산)",
+    "image": "assets/products/lahan.jpg",
+    "art": "toy",
+    "color": "#f5ead5",
+    "naverUrl": "https://naver.me/IGs0SDSY",
+    "coupangUrl": "",
+    "demo": false,
+    "photoKind": "lifestyle"
   }
 ];

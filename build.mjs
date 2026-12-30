@@ -11,4 +11,4 @@ for(const file of ['products.js','shelf-render.js','app.js'])html=html.replace(`
 html=html.replace('src="assets/kkanbi-shelf.png"',()=>`src="data:image/png;base64,${fs.readFileSync(path.join(base,'assets/kkanbi-shelf.png')).toString('base64')}"`);
 html=html.replace('<div id="products" class="shelves"></div>',()=>`<div id="products" class="shelves">${context.window.KKANBI_SHELF.render(productsForHtml,context.window.KKANBI_PINNED_ID)}</div>`);
 html=html.replace('</body>',()=>`<script>\n${'window.KKANBI_PINNED_ID = '+JSON.stringify(context.window.KKANBI_PINNED_ID)+';\nwindow.KKANBI_PRODUCTS = '+JSON.stringify(productsForHtml)+';\n'+['shelf-render.js','app.js'].map(read).join('\n')}\n</script>\n</body>`);
-fs.writeFileSync(path.join(base,'index.html'),html);console.log(`Built ${context.window.KKANBI_PRODUCTS.length} products on 5 category shelves.`);
+fs.writeFileSync(path.join(base,'index.html'),html);console.log(`Built ${context.window.KKANBI_PRODUCTS.length} products on ${context.window.KKANBI_SHELF.groups.length} category shelves.`);

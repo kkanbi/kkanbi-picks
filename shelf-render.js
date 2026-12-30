@@ -1,7 +1,7 @@
 (() => {
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const grades={'어나더레벨':6,'강추':5,'추천':4};
- const groups=[['toys','장난감 선반','작은 손이 자꾸 향하는 것들'],['books','책 선반','넘기고, 만지고, 들여다보고'],['household','생활용품 선반','우리 집 하루를 조금 편하게'],['clothing','옷 선반','입고 먹고 꼬물거리는 하루'],['food','먹거리 선반','엄마도 맛있는 거 먹어야지']];
+ const groups=[['toys','장난감 선반','작은 손이 자꾸 향하는 것들'],['books','책 선반','넘기고, 만지고, 들여다보고'],['household','생활용품 선반','우리 집 하루를 조금 편하게'],['clothing','옷 선반','입고 먹고 꼬물거리는 하루'],['food','먹거리 선반','엄마도 맛있는 거 먹어야지'],['stay','여행·숙소 선반','아기랑 직접 자 보고 고른 곳']];
  const drawings={
  edutable:'<path d="m50 112-14 65m107-65 14 65" stroke="#6083a0" stroke-width="12"/><rect x="31" y="53" width="127" height="84" rx="17" fill="#a7c9c7"/><rect x="43" y="63" width="104" height="48" rx="10" fill="#f7e9b6"/><circle cx="60" cy="81" r="11" fill="#dc937d"/><circle cx="92" cy="81" r="11" fill="#afba83"/><path d="m115 71 18 10-18 10Z" fill="#d5ac6b"/><path d="M48 118h96" stroke="#fefbf2" stroke-width="15"/><path d="M59 111v15m17-15v15m17-15v15m17-15v15m17-15v15" stroke="#d89b77" stroke-width="8"/>',
  funnybook:'<path d="M29 48q34-7 66 7 34-14 66-7v110q-34-7-66 7-34-14-66-7Z" fill="#f4d3a9"/><path d="M95 55v110" stroke="#b96b63" stroke-width="5"/><rect x="35" y="55" width="53" height="99" rx="5" fill="#a6b68c"/><rect x="102" y="55" width="53" height="99" rx="5" fill="#e4a679"/><path d="M109 74h39m-39 19h39m-39 19h39" stroke="#fff3d9" stroke-width="3"/><circle cx="120" cy="74" r="6" fill="#b487ab"/><circle cx="137" cy="93" r="6" fill="#8da9a2"/><path d="m44 115 16-21 17 21Z" fill="#ecce87"/>',
