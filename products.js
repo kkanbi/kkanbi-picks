@@ -255,6 +255,7 @@ window.KKANBI_PRODUCTS = [
     "art": "toy",
     "color": "#f5ead5",
     "naverUrl": "https://naver.me/IGs0SDSY",
+    "blogUrl": "https://blog.naver.com/creator_kkanbi/224538512698",
     "coupangUrl": "",
     "demo": false,
     "photoKind": "lifestyle"
